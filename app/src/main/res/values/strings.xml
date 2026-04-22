@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">FocusTimerPN</string>
+    <string name="focus_mode">FOCUS SESSION</string>
+    <string name="short_break">SHORT BREAK</string>
+    <string name="long_break">LONG BREAK</string>
+    <string name="default_timer">25:00</string>
+    <string name="start_focus_session">Start Focus Session</string>
+    <string name="stop_session">Stop Session</string>
+    <string name="timer_done">Session Finished!</string>
+    <string name="focus_broken">Stay focused! Session was reset.</string>
+    <string name="sessions_completed">Sessions Completed: %1$d</string>
+
+    <!-- Study Quotes -->
+    <string name="quote_1">"The secret of getting ahead is getting started."</string>
+    <string name="quote_2">"It always seems impossible until it\'s done."</string>
+    <string name="quote_3">"Don\'t stop until you\'re proud."</string>
+    <string name="quote_4">"Focus on being productive instead of busy."</string>
+    <string name="quote_5">"Success is the sum of small efforts, repeated day in and day out."</string>
+
+    <!-- Sound Options -->
+    <string name="sound_off">Off</string>
+    <string name="sound_rain">Rain</string>
+    <string name="sound_white_noise">Noise</string>
+    <string name="sound_lofi">Lo-fi</string>
+    <string name="sound_label">Focus Sounds</string>
+    <string name="btn_spotify">Open Study Music on Spotify</string>
+</resources>
